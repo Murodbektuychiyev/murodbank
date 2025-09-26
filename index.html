@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MURODBANK - Ilk milliy raqamli bank</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" type="image/png" href="./images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <header class="top-header">
+    <div class="container">
+        <div class="top-nav-content">
+            
+            <a href="./index.html" class="logo">
+                <img src="images/favicon.png" alt="MURODBANK Logo" class="header-logo-img">
+                <span class="logo-text">MURODBANK</span>
+            </a>
+            
+            <nav class="utility-nav">
+                <a href="#">JISMONIY SHAXSLAR</a>
+                <a href="#">BIZNES</a>
+                <a href="#">BANK HAQIDA</a>
+                <a href="#">Ofis manzillari</a>
+                <a href="#">Valyutalar kursi</a>
+                <a href="#" class="call"><i class="fas fa-phone"></i> 1290</a>
+                <a href="#" class="lang-switcher"><i class="fas fa-globe"></i> O'zbekcha</a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+    <nav class="main-navbar">
+        <div class="container">
+            <div class="secondary-nav-content">
+                <i class="fas fa-search search-icon"></i>
+                <a href="#">Hamkorlar</a>
+                <a href="#">Kartalar</a>
+                <a href="#">To'lovlar</a>
+                <a href="#">Omonatlar</a>
+                <a href="#">Kreditlar</a>
+                <a href="#">Xalqaro transferlar</a>
+                <a href="#">Tariflar</a>
+                <a href="#">Aksiyalar</a>
+                <a href="#">Yangiliklar</a>
+                <i class="material-icons cart-icon">smartphone</i>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="main-screen-wrapper">
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="container">
+                    <div class="carousel-container">
+                        <div class="carousel-track" style="transform: translateX(0px);">
+                            
+                            <div class="carousel-slide slide-1 active" data-index="0">
+                                <div class="text-block">
+                                    <h1 class="bank-logo-main">MURODBANK</h1>
+                                    <h2>Sizning Moliyaviy Erkinligingiz Uchun Eng Yaxshi Yechimlar</h2>
+                                    <p>Biz zamonaviy bank xizmatlarini taklif etamiz, barchasi sizning mobil ilovangizda.</p>
+                                    <button class="hero-btn">Hisob Ochish</button>
+                                </div>
+                                <div class="image-block">
+                                    <img src="./images/mockup1.png" alt="Mobil Ilova Ekran Mockup" class="hero-image">
+                                </div>
+                            </div>
+                            
+                            <div class="carousel-slide slide-2" data-index="1">
+                                <div class="text-block">
+                                    <h1 class="bank-logo-main">Tezkor Kreditlar</h1>
+                                    <h2>Biznesingizni Kengaytirish Imkoniyati!</h2>
+                                    <p>Qulay shartlar asosida tezkor mikro-kreditlarni oling.</p>
+                                    <button class="hero-btn">Kredit Rasmiylashtirish</button>
+                                </div>
+                                <div class="image-block">
+                                    <img src="./images/mockup2.png" alt="Kredit Ekran Mockup" class="hero-image">
+                                </div>
+                            </div>
+                            
+                            <div class="carousel-slide slide-3" data-index="2">
+                                <div class="text-block">
+                                    <h1 class="bank-logo-main">Yuqori Foizli Omonatlar</h1>
+                                    <h2>Pulingizni Biz Bilan Ko'paytiring!</h2>
+                                    <p>Eng yuqori yillik foiz stavkalari bilan depozitlarni tanlang.</p>
+                                    <button class="hero-btn">Omonat Ochish</button>
+                                </div>
+                                <div class="image-block">
+                                    <img src="./images/mockup3.png" alt="Omonat Ekran Mockup" class="hero-image">
+                                </div>
+                            </div>
+
+                            <div class="carousel-slide slide-4" data-index="3">
+                                <div class="text-block">
+                                    <h1 class="bank-logo-main">Xavfsiz Onlayn To'lovlar</h1>
+                                    <h2>Har Qanday Joydan To'lovlarni Bajarish!</h2>
+                                    <p>24/7 onlayn banking xizmatlari bilan to'lovlarni amalga oshiring.</p>
+                                    <button class="hero-btn">To'lovlarni Boshqarish</button>
+                                </div>
+                                <div class="image-block">
+                                    <img src="./images/mockup4.png" alt="Omonat Ekran Mockup" class="hero-image">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+            
+            <div class="carousel-indicators">
+                <span class="dot active" data-slide-to="0"></span>
+                <span class="dot" data-slide-to="1"></span>
+                <span class="dot" data-slide-to="2"></span>
+                <span class="dot" data-slide-to="3"></span>
+            </div>
+            
+        </section>
+
+        <section class="news-section">
+            <div class="container">
+                
+                <div class="news-header">
+                    <h2>Foydali Yangiliklar</h2>
+                    <div class="news-controls">
+                        <button class="news-prev"> &lt; Oldingi </button>
+                        <button class="news-next"> Keyingi &gt; </button>
+                    </div>
+                </div>
+
+                <div class="news-carousel-container">
+                    <div class="news-track">
+                        
+                        <div class="news-card" data-news-index="0">
+                            <div class="news-image-wrapper">
+                                <img src="./images/news1.jpg" alt="Yangilik Rasmi" class="news-img">
+                            </div>
+                            <div class="news-content-wrapper">
+                                <h3>MURODBANK Visa Classic va Visa Infinite kartalarini taqdim etadi</h3>
+                                <p>22.09.2025</p>
+                            </div>
+                        </div>
+
+                        <div class="news-card" data-news-index="1">
+                            <div class="news-image-wrapper">
+                                <img src="./images/news2.jpg" alt="Yangilik Rasmi" class="news-img">
+                            </div>
+                            <div class="news-content-wrapper">
+                                <h3>Moliyaviy savodxonlikni oshiramiz!</h3>
+                                <p>21.09.2025</p>
+                            </div>
+                        </div>
+                        
+                        <div class="news-card" data-news-index="2">
+                            <div class="news-image-wrapper">
+                                <img src="./images/news3.jpg" alt="Yangilik Rasmi" class="news-img">
+                            </div>
+                            <div class="news-content-wrapper">
+                                <h3>100 milliongacha komissiyasiz — Mastercard Milliy bilan imkoniyatlaringizni kengaytiring</h3>
+                                <p>20.09.2025</p>
+                            </div>
+                        </div>
+                        
+                        <div class="news-card" data-news-index="3">
+                            <div class="news-image-wrapper">
+                                <img src="./images/news4.jpg" alt="Yangilik Rasmi" class="news-img">
+                            </div>
+                            <div class="news-content-wrapper">
+                                <h3>Komissiyasiz to'lovlar endi yanada qulay!</h3>
+                                <p>19.09.2025</p>
+                            </div>
+                        </div>
+                        
+                        <div class="news-card" data-news-index="4">
+                            <div class="news-image-wrapper">
+                                <img src="./images/news5.jpg" alt="Yangilik Rasmi" class="news-img">
+                            </div>
+                            <div class="news-content-wrapper">
+                                <h3>MURODBANK va Beepul O‘zbekiston raqamli banking bozorida hamkor bo‘ldi</h3>
+                                <p>18.09.2025</p>
+                            </div>
+                        </div>
+
+                        <div class="news-card" data-news-index="5">
+                            <div class="news-image-wrapper">
+                                <img src="./images/news6.jpg" alt="Yangilik Rasmi" class="news-img">
+                            </div>
+                            <div class="news-content-wrapper">
+                                <h3>Mastercard bilan chet elda pul yechish.</h3>
+                                <p>17.09.2025</p>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <div class="news-footer">
+                    <a href="#" class="more-news-btn">Barcha yangiliklarni ko'rish</a>
+                </div>
+
+            </div>
+        </section>
+
+    </div> 
+
+    <section class="features-section">
+        <div class="container">
+            <h2>Asosiy Bank Xizmatlarimiz</h2>
+            <div class="features-grid">
+                
+                <div class="feature-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Kartalar</h3>
+                    <p>Humo, UzCard va Visa kartalari bilan barcha amallarni bajaring.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h3>Kreditlar</h3>
+                    <p>Biznesingizni kengaytirish uchun qulay shartlarda kreditlar oling.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-money-check-alt"></i>
+                    <h3>Omonatlar</h3>
+                    <p>Yuqori yillik foizlarda omonatlaringizni ko'paytiring.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h3>Transferlar</h3>
+                    <p>Xalqaro va mahalliy pul o'tkazmalarini tezkor amalga oshiring.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="installment-section">
+        <div class="container">
+            <div class="installment-content">
+                
+                <div class="installment-text-block">
+                    <h2>Bo'lib to'lash evaziga xarid qiling</h2>
+                    <p class="subtitle">Haqiqiy bo'lib to'lash, ortiqcha to'lovlar va foizsiz. Istalgan do'kondan xarid qiling!</p>
+                    
+                    <ul class="installment-categories">
+                        <li><i class="fas fa-tshirt"></i> Kiyim va poyabzal</li>
+                        <li><i class="fas fa-tv"></i> Maishiy texnika</li>
+                        <li><i class="fas fa-couch"></i> Mebel va uy jihozlari</li>
+                        <li><i class="fas fa-gift"></i> Sovg'alar</li>
+                        <li><i class="fas fa-plane-departure"></i> Turizm</li>
+                        <li><i class="fas fa-car-side"></i> Avto mahsulotlari</li>
+                    </ul>
+
+                    <button class="installment-btn">Batafsil ma'lumot</button>
+                </div>
+                
+                <div class="installment-image-block">
+                    <img src="./images/block-buy-instalment-img.png" alt="Bo'lib to'lash taklifi" class="installment-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="savings-section">
+        <div class="container savings-content">
+            
+            <div class="savings-text-block">
+                <h2>Orzu qilingan maqsadlar uchun mablag'ni MURODBANK bilan jamg‘arib boring</h2>
+
+                <p class="savings-description">Qisman qaytarib olish imkoniyati mavjud bo'lgan va muddatidan oldin yopilgan taqdirda yo‘qotishlarsiz qulay omonatlar. Yillik foiz stavkasi 23%</p>
+                <p class="savings-note">Minimal omonat summasi 500 000 so‘m</p>
+                <p class="savings-note">Maksimal omonat summasi 1 000 000 000 so‘m</p>
+                <p class="savings-note">Omonat muddati 12 dan 24 oygacha</p>
+
+                <div class="calculator-inputs">
+                    <div class="input-group">
+                        <label for="summa-input">Summa (Boshlang'ich kiritim):</label>
+                        <input type="number" 
+                               id="summa-input" 
+                               value="500000" 
+                               min="500000" 
+                               max="1000000000" 
+                               step="100000" 
+                               class="calc-input">
+                    </div>
+                    <div class="input-group">
+                        <label for="muddat-select">Muddatga (Oy):</label>
+                        <select id="muddat-select" class="calc-input">
+                            <option value="12">12 oy</option>
+                            <option value="24" selected>24 oy</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="calculator-results">
+                    <div class="result-item">
+                        <span class="result-label">Jami yig‘ilgan summa:</span>
+                        <span class="result-value" id="total-savings">5 000 000 so‘m</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">O'rtacha oylik tushum (foiz):</span>
+                        <span class="result-value" id="monthly-interest">0 so‘m</span>
+                    </div>
+                </div>
+
+                <a href="#" class="savings-btn">Haqida batafsil</a>
+
+                <p class="disclaimer">
+                    Hisob-kitob xomaki hisolanadi. Omonat bo‘yicha aniq shartlarni arizani rasmiylashtirgandan so‘ng bilib olishingiz mumkin.
+                </p>
+
+            </div>
+            
+            <div class="savings-image-block">
+                <img src="./images/savings_piggybank.png" alt="Omonat va jamg'arma" class="savings-img">
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="cards-section">
+        <div class="container cards-content">
+            
+            <div class="main-card-block">
+                <div class="card-info-box">
+                    <h3>Karta MASTERCARD MILLIY</h3>
+                    
+                    <div class="card-advantages">
+                        <ul>
+                            <li>🛍️ So‘mda chet elda xaridlar</li>
+                            <li>💳 To‘lovlar uchun 0% komissiya</li>
+                            <li>🚚 Bepul yetkazib berish</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card-image-box">
+                        <img src="./images/murodbank_mastercard.png" alt="MURODBANK MasterCard Milliy" class="card-main-img">
+                    </div>
+                    
+                    <div class="card-buttons">
+                        <a href="#" class="card-btn details-btn">Batafsil</a>
+                        <a href="#" class="card-btn order-btn">Kartaga buyurtma berish</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="other-cards-block">
+                <h3 class="other-cards-title">Boshqa kartalar</h3>
+                <ul class="card-list">
+                    <li>
+                        <a href="#">MASTERCARD MILLIY <span class="arrow">&gt;</span></a>
+                    </li>
+                    <li>
+                        <a href="#">VISA BLACK <span class="arrow">&gt;</span></a>
+                    </li>
+                    <li>
+                        <a href="#">UZCARD <span class="arrow">&gt;</span></a>
+                    </li>
+                    <li>
+                        <a href="#">VISA CLASSIC <span class="arrow">&gt;</span></a>
+                    </li>
+                    <li>
+                        <a href="#">UZCARD KIDS <span class="arrow">&gt;</span></a>
+                    </li>
+                    <li>
+                        <a href="#">HUMO TRIA <span class="arrow">&gt;</span></a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="currency-section">
+        <div class="container">
+            <h2 class="section-title">Valyuta kurslari</h2> 
+            
+            <div class="currency-rates-block">
+                <div class="currency-item">
+            <div class="currency-icon">$</div>
+        
+            <div class="rate-column">
+                <span class="rate-label">Sotib olish</span>
+                <div class="rate-value-wrap">
+                    <span class="rate-value">12 080,00</span>
+                    <span class="rate-change down">▼</span> 
+                </div>
+            </div>
+        
+            <div class="rate-column">
+                <span class="rate-label">Sotish</span>
+                <div class="rate-value-wrap">
+                    <span class="rate-value">12 215,00</span>
+                    <span class="rate-change down">▼</span> 
+                </div>
+            </div>
+        
+            <div class="rate-column main-rate">
+                <span class="rate-label">MB kursi</span>
+                <div class="rate-value-wrap">
+                    <span class="rate-value">12 199,71</span>
+                    <span class="rate-change down">▼</span> 
+                </div>
+            </div>
+    </div> 
+    
+    <div class="currency-item">
+        <div class="currency-icon">€</div>
+        
+        <div class="rate-column">
+            <span class="rate-label">Sotib olish</span>
+            <div class="rate-value-wrap">
+                <span class="rate-value">12 930,00</span>
+                <span class="rate-change down">▼</span> 
+            </div>
+        </div>
+        
+        <div class="rate-column">
+            <span class="rate-label">Sotish</span>
+            <div class="rate-value-wrap">
+                <span class="rate-value">14 400,00</span>
+                <span class="rate-change down">▼</span> 
+            </div>
+        </div>
+        
+        <div class="rate-column main-rate">
+            <span class="rate-label">MB kursi</span>
+            <div class="rate-value-wrap">
+                <span class="rate-value">14 328,56</span>
+                <span class="rate-change down">▼</span> 
+            </div>
+        </div>
+    </div>
+    
+    <div class="currency-item last-item">
+        <div class="currency-icon">₽</div>
+        
+        <div class="rate-column">
+            <span class="rate-label">Sotib olish</span>
+            <div class="rate-value-wrap">
+                <span class="rate-value">110,00</span>
+                <span class="rate-change down">▼</span> 
+            </div>
+        </div>
+        
+        <div class="rate-column">
+            <span class="rate-label">Sotish</span>
+            <div class="rate-value-wrap">
+                <span class="rate-value">150,00</span>
+                <span class="rate-change up">▲</span> 
+            </div>
+        </div>
+        
+        <div class="rate-column main-rate">
+            <span class="rate-label">MB kursi</span>
+            <div class="rate-value-wrap">
+                <span class="rate-value">146,09</span>
+                <span class="rate-change up">▲</span> 
+            </div>
+        </div>
+    </div>
+    
+    <div class="currency-button-wrap">
+        <a href="#" class="btn currency-btn">Barcha valyutalar kursi</a>
+    </div>
+        </div>
+    </section>
+
+    <section class="app-section final-design">
+        <div class="container app-final-content">
+            
+            <div class="app-left-content"> 
+                <h2 class="app-title">MURODBANK mobil ilova</h2>
+                <p class="app-description">Ilovaning barcha imkoniyatlari sizning smartfoningizda: Pullarni to‘g‘ridan-to‘g‘ri smartfoningizdan boshqaring. Yerning har qanday nuqtasida. Har qanday vaqtda foydalaning.</p>
+                
+                <div class="app-download-and-detail">
+                    <div class="app-download-buttons">
+                        <a href="#" class="app-download-btn google-play-btn">
+                            <img src="./images/google-play-icon.svg" alt="Google Play">
+                            <div class="app-text-wrap">
+                                <span>Available on the</span> 
+                                <span>Google Play</span>
+                            </div>
+                        </a>
+                        <a href="#" class="app-download-btn app-store-btn">
+                            <img src="./images/app-store-icon.svg" alt="App Store">
+                            <div class="app-text-wrap">
+                                <span>Download on the</span>
+                                <span>App Store</span>
+                            </div>
+                        </a>
+                    </div>
+                    </div>
+            </div>
+            
+            <div class="app-right-image-final">
+                <img src="./images/mockup1.png" alt="MURODBANK mobil ilovasi maketi" class="app-model-img">
+            </div>
+            
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                
+                <div class="footer-info">
+                    <h3 class="footer-logo">MURODBANK</h3>
+                    <p><i class="fas fa-info-circle"></i> O‘zbekiston Respublikasi Markaziy banki MURODBANKning asosiy moliyaviy nazoratchi organi hisoblanadi.</p>
+                    <p>Ilk milliy raqamli bank</p>
+                    <p>Raqamli xizmatlar</p>
+                    <p>Moliyaviy yechimlar</p>
+                    <p>Texnologik yechimlar</p>
+                    <p>Biznesingiz uchun yechimlar</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Mijozlarga</h4>
+                    <a href="#">Tariflar</a>
+                    <a href="#">Xavfsizlik</a>
+                    <a href="#">Savol va javoblar</a>
+                    <a href="#">Texnik yordam</a>
+                    <a href="#">Mobil ilova</a>
+                    <a href="#">Kartalar</a>
+                    <a href="#">Kreditlar</a>
+                    <a href="#">Omonatlar</a>
+                    <a href="#">Depozitlar</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Kompaniya</h4>
+                    <a href="#">Bank Haqida</a>
+                    <a href="#">Bo'sh ish o'rnlari</a>
+                    <a href="#">Yangiliklar</a>
+                    <a href="#">Bank hujjatlari</a>
+                    <a href="#">Rahbariyat</a>
+                    <a href="#">Axborot xizmati</a>
+                    <a href="#">Investitsiyalar</a>
+                    <a href="#">Jamg'arma</a>
+                    <a href="#">Aksiyalar</a>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Aloqa</h4>
+                    <p><i class="fas fa-phone"></i> 5636</p>
+                    <p><i class="fas fa-phone"></i> +998 50 017-56-36</p>
+                    <p><i class="fas fa-phone"></i> +998 94 779-779-7185</p>
+                    <p><i class="fas fa-envelope"></i> murodbektuychiyev83@gmail.com</p>
+                    Ishonch telefoni (24/7): <p><i class="fas fa-phone"></i> +998 50 017-56-36</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Qahqadaryo viloyati,<br>Koson tumani,<br>Ushoqtepa ko'chasi, 49-uy</p>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Ijtimoiy tarmoqlar</h4>
+                    <div class="social-links">
+                        <a href="https://telegram.me/TMB_2009" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="https://www.instagram.com/golearnuzb/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@ITCraft_Murodbek" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/in/murodbek-tuychiyev-326b59315/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/Murodbektuychiyev/" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                    <h4 class="izoh">Bizni ijtimoiy tarmoqlarda kuzatib boring</h4>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                &copy; 2025 MURODBANK. Barcha huquqlar himoyalangan.
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/script.js"></script>
+    </body>
+</html>
